@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shamanth Shetty K R | Aspiring Software Engineer & Backend Developer</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Shamanth Shetty K R, an Aspiring Software Engineer specializing in Python, Backend Development (Django, Flask), Deep Learning, and Database Management.">
+    <meta name="keywords" content="Shamanth Shetty K R, Software Engineer, Python, Django, Flask, Backend Developer, Deep Learning, ML, Portfolio, LeetCode, VTU">
+    <meta name="author" content="Shamanth Shetty K R">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shamanth Shetty K R | Portfolio">
+    <meta property="og:description" content="Aspiring Software Engineer specializing in Python backend and deep learning model implementation.">
+    <meta property="og:image" content="images/daru_net_thumbnail.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Shamanth Shetty K R | Portfolio">
+    <meta property="twitter:description" content="Aspiring Software Engineer specializing in Python backend and deep learning model implementation.">
+    <meta property="twitter:image" content="images/daru_net_thumbnail.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Custom Scroll Progress -->
+    <div id="scroll-progress"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="nav-container container">
+            <a href="#home" class="logo" id="logo-link">
+                <span class="logo-accent">&lt;</span>Shamanth<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                <div class="hamburger-menu" id="hamburger-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero-section section" id="home">
+            <div class="hero-container container grid">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Welcome to my universe</span>
+                    <h1 class="hero-title">Shamanth Shetty K R</h1>
+                    <div class="hero-typewriter">
+                        <span class="text-static">I am an </span>
+                        <span class="text-dynamic" id="typewriter-text"></span>
+                        <span class="typewriter-cursor">|</span>
+                    </div>
+                    <p class="hero-description">
+                        Aspiring Software Engineer with a deep passion for Backend Development, Python ecosystem, Machine Learning, and Algorithms. I build robust database architectures and deploy optimized Deep Learning applications.
+                    </p>
+                    
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary" id="cta-contact-btn">Get In Touch</a>
+                        <a href="#projects" class="btn btn-outline" id="cta-projects-btn">View Projects</a>
+                    </div>
+                    
+                    <div class="hero-socials">
+                        <a href="mailto:shamanthshettykr52@gmail.com" class="social-icon-wrapper" aria-label="Email" title="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/shamanth-shetty-kr-065483339" target="_blank" rel="noopener" class="social-icon-wrapper" aria-label="LinkedIn" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/shamanthshettykr" target="_blank" rel="noopener" class="social-icon-wrapper" aria-label="GitHub" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://leetcode.com/u/shamanthshettykr" target="_blank" rel="noopener" class="social-icon-wrapper" aria-label="LeetCode" title="LeetCode">
+                            <i class="fa-solid fa-code"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-display">
+                    <!-- Interactive Visual Mockup (Developer ID / Code Card) -->
+                    <div class="code-card">
+                        <div class="code-card-header">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                            <span class="file-name">profile_controller.py</span>
+                        </div>
+                        <div class="code-card-body">
+                            <pre><code><span class="keyword">class</span> <span class="class-name">SoftwareEngineer</span>:
+    <span class="keyword">def</span> <span class="function-name">__init__</span>(self):
+        self.name = <span class="string">"Shamanth Shetty K R"</span>
+        self.role = <span class="string">"Backend & Python Specialist"</span>
+        self.location = <span class="string">"Karnataka, India"</span>
+        self.skills = [
+            <span class="string">"Python"</span>, <span class="string">"Django"</span>, <span class="string">"Flask"</span>, 
+            <span class="string">"MySQL"</span>, <span class="string">"Deep Learning"</span>
+        ]
+
+    <span class="keyword">def</span> <span class="function-name">get_current_status</span>(self):
+        <span class="keyword">return</span> {
+            <span class="string">"learning"</span>: <span class="string">"BE Computer Science"</span>,
+            <span class="string">"leetcode_solved"</span>: <span class="number">260</span>,
+            <span class="string">"seeking"</span>: <span class="string">"Backend SWE Internships"</span>
+        }
+
+<span class="comment"># Instantiate profile and query status</span>
+me = SoftwareEngineer()
+print(me.get_current_status())</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator-container">
+                <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+                    <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section section">
+            <div class="stats-container container grid">
+                <div class="stat-card card text-center">
+                    <span class="stat-number count-up" data-target="260">0</span><span class="stat-number-plus">+</span>
+                    <h3 class="stat-title">LeetCode Problems</h3>
+                </div>
+                <div class="stat-card card text-center">
+                    <span class="stat-number count-up" data-target="5">0</span>
+                    <h3 class="stat-title">NPTEL Certifications</h3>
+                </div>
+                <div class="stat-card card text-center">
+                    <span class="stat-number">8.63</span>
+                    <h3 class="stat-title">VTU Engineering CGPA</h3>
+                </div>
+                <div class="stat-card card text-center">
+                    <span class="stat-number count-up" data-target="3">0</span>
+                    <h3 class="stat-title">Deep Learning Projects</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section class="about-section section" id="about">
+            <div class="container">
+                <h2 class="section-title text-center">About Me & Education</h2>
+                <div class="section-subtitle text-center">A trace of my educational milestone and background</div>
+                
+                <div class="about-grid grid">
+                    <div class="about-info card">
+                        <div class="about-profile-header">
+                            <div class="profile-photo-wrapper">
+                                <img src="images/shamanth_photo.jpg" alt="Shamanth Shetty K R" class="profile-photo">
+                            </div>
+                            <div>
+                                <h3 class="about-name">Shamanth Shetty K R</h3>
+                                <p class="about-tag">Backend Developer & Python Specialist</p>
+                            </div>
+                        </div>
+                        <p class="about-text">
+                            Hello! I'm Shamanth, a highly motivated Computer Science Undergraduate based in Chikkamagaluru, Karnataka. With a solid foundation in Python development and a deep curiosity for backend system architectures, I love solving complex structural problems.
+                        </p>
+                        <p class="about-text">
+                            My journey in tech is driven by coding algorithms and building practical models. I have completed trainee experience in AI and ML (Palle Technologies) and hold multiple certifications from IIT institutions in Python, Java, and Machine Learning.
+                        </p>
+                        <div class="about-details grid">
+                            <div class="detail-item">
+                                <i class="fa-solid fa-map-location-dot detail-icon"></i>
+                                <span>Chikkamagaluru, KA, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa-solid fa-envelope detail-icon"></i>
+                                <span>shamanthshettykr52@gmail.com</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa-solid fa-phone detail-icon"></i>
+                                <span>+91 97406 42860</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fa-solid fa-graduation-cap detail-icon"></i>
+                                <span>Ongoing B.E in CS</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="education-timeline container">
+                        <h3 class="timeline-heading"><i class="fa-solid fa-school-flag"></i> Academic Path</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Ongoing</div>
+                                <div class="timeline-card card">
+                                    <h4 class="timeline-title">Bachelor of Engineering in Computer Science</h4>
+                                    <p class="timeline-org">Adichunchanagiri Institute of Technology, VTU</p>
+                                    <div class="timeline-meta">
+                                        <span class="badge badge-accent">CGPA: 8.63</span>
+                                    </div>
+                                    <p class="timeline-desc">Acquiring detailed knowledge in core computer science elements, including Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks, and Machine Learning.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Mar 2022</div>
+                                <div class="timeline-card card">
+                                    <h4 class="timeline-title">Pre-University Course (PUC)</h4>
+                                    <p class="timeline-org">SDM PU College, Ujire</p>
+                                    <div class="timeline-meta">
+                                        <span class="badge">Result: 86.66%</span>
+                                    </div>
+                                    <p class="timeline-desc">Specialized in PCMB (Physics, Chemistry, Mathematics, Biology) core curriculum with a focus on analytical thinking and mathematical skills.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Apr 2020</div>
+                                <div class="timeline-card card">
+                                    <h4 class="timeline-title">Secondary School Leaving Certificate (SSLC)</h4>
+                                    <p class="timeline-org">St Joseph’s High School, Chikkamagaluru</p>
+                                    <div class="timeline-meta">
+                                        <span class="badge">Result: 85.28%</span>
+                                    </div>
+                                    <p class="timeline-desc">Completed high school curriculum with outstanding performance in Science, Mathematics, and Computer Basics.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section section" id="skills">
+            <div class="container">
+                <h2 class="section-title text-center">Technical & Core Skills</h2>
+                <div class="section-subtitle text-center">My toolbox and technological stacks I work with</div>
+                
+                <div class="skills-grid grid">
+                    <!-- Programming languages -->
+                    <div class="skills-category-card card">
+                        <h3 class="skills-category-title"><i class="fa-solid fa-code"></i> Languages</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill fill-python" style="width: 0%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>C Language</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill fill-c" style="width: 0%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>SQL</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill fill-sql" style="width: 0%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Web & Backend -->
+                    <div class="skills-category-card card">
+                        <h3 class="skills-category-title"><i class="fa-solid fa-server"></i> Web & Frameworks</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Django</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill fill-django" style="width: 0%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Flask</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill fill-flask" style="width: 0%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML / CSS / JS</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill fill-web" style="width: 0%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- AI & Data Science -->
+                    <div class="skills-category-card card">
+                        <h3 class="skills-category-title"><i class="fa-solid fa-brain"></i> Machine / Deep Learning</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Supervised Learning</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill fill-supervised" style="width: 0%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Neural Networks (Keras/TensorFlow)</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill fill-neural" style="width: 0%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Data Preprocessing (NumPy/Pandas)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill fill-preprocessing" style="width: 0%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DSA & Problem Solving -->
+                    <div class="skills-category-card card highlight-card grid-col-span-2">
+                        <div class="highlight-layout grid">
+                            <div class="highlight-desc">
+                                <h3 class="skills-category-title highlight-title"><i class="fa-solid fa-brain-circuit"></i> DSA & Problem Solving</h3>
+                                <p class="highlight-text">
+                                    I am active in competitive programming and problem-solving, having resolved over <strong>260+ questions on LeetCode</strong> and similar platforms. I focus on optimizing computational complexities and implementing structural logic.
+                                </p>
+                                <div class="keyword-tags">
+                                    <span class="tag">Recursion</span>
+                                    <span class="tag">Dynamic Programming</span>
+                                    <span class="tag">Graph Algorithms</span>
+                                    <span class="tag">Arrays & Trees</span>
+                                    <span class="tag">OOP Principles</span>
+                                </div>
+                            </div>
+                            <div class="highlight-stats-container">
+                                <div class="leetcode-circle-chart">
+                                    <svg viewBox="0 0 36 36" class="circular-chart">
+                                        <path class="circle-bg"
+                                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
+                                        />
+                                        <path class="circle"
+                                            stroke-dasharray="72, 100"
+                                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
+                                        />
+                                        <text x="18" y="20.35" class="percentage">260+</text>
+                                    </svg>
+                                </div>
+                                <span class="leetcode-label">Solved on LeetCode</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & AI Ecosystem -->
+                    <div class="skills-category-card card">
+                        <h3 class="skills-category-title"><i class="fa-solid fa-screwdriver-wrench"></i> Tools & AI Ecosystem</h3>
+                        <div class="tools-container">
+                            <div class="tool-tag" title="Version Control"><i class="fa-brands fa-git-alt"></i> Git</div>
+                            <div class="tool-tag" title="IDE"><i class="fa-solid fa-laptop-code"></i> VS Code</div>
+                            <div class="tool-tag" title="Python IDE"><i class="fa-solid fa-cube"></i> PyCharm</div>
+                            <div class="tool-tag" title="Database Management"><i class="fa-solid fa-database"></i> MySQL</div>
+                            <div class="tool-tag" title="AI Coding Assistant"><i class="fa-solid fa-robot"></i> Trae AI</div>
+                            <div class="tool-tag" title="AI coding tool"><i class="fa-solid fa-arrow-pointer"></i> Cursor AI</div>
+                            <div class="tool-tag" title="Copilot"><i class="fa-solid fa-bolt"></i> Augment AI</div>
+                            <div class="tool-tag" title="Large Language Model"><i class="fa-solid fa-microchip"></i> Claude & ChatGPT</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section section" id="projects">
+            <div class="container">
+                <h2 class="section-title text-center">Academic & Core Projects</h2>
+                <div class="section-subtitle text-center">Explore selected projects demonstrating backend skills and machine learning integration</div>
+                
+                <!-- Filter Buttons -->
+                <div class="filter-buttons-container">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="dl-ml">Deep Learning / ML</button>
+                    <button class="filter-btn" data-filter="fullstack">Full-Stack / Web</button>
+                </div>
+                
+                <div class="projects-grid grid" id="projects-container">
+                    <!-- Project 1: DARU-Net -->
+                    <div class="project-card card" data-category="dl-ml">
+                        <div class="project-img-wrapper">
+                            <img src="images/daru_net_thumbnail.png" alt="DARU-Net Satellite Forest Burned Area Detection" class="project-img">
+                            <div class="project-overlay">
+                                <span class="project-link-text">Deep Learning</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="badge">Python</span>
+                                <span class="badge">Flask</span>
+                                <span class="badge">Satellite Imagery</span>
+                                <span class="badge">DL</span>
+                            </div>
+                            <h3 class="project-title">DARU-Net: Forest Burned Area Detection</h3>
+                            <p class="project-description">
+                                A dual-path deep learning model utilizing Sentinel-1 SAR and Sentinel-2 optical satellite imagery to analyze and detect forest burn boundaries. Implemented a Flask backend web app to allow geospatial imaging uploads, rendering accuracy metrics, contour overlay masks, and performance visualizations.
+                            </p>
+                            <div class="project-footer">
+                                <span class="project-date"><i class="fa-regular fa-calendar"></i> Jan 2025</span>
+                                <div class="project-actions">
+                                    <a href="https://github.com/shamanthshettykr" target="_blank" rel="noopener" class="project-action-link" title="Source Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: OCT Eye Disease Classification -->
+                    <div class="project-card card" data-category="dl-ml">
+                        <div class="project-img-wrapper">
+                            <img src="images/oct_classification_thumbnail.png" alt="OCT Retinal Eye Disease Classification" class="project-img">
+                            <div class="project-overlay">
+                                <span class="project-link-text">Computer Vision</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="badge">Python</span>
+                                <span class="badge">Flask</span>
+                                <span class="badge">TensorFlow</span>
+                                <span class="badge">SQLite</span>
+                            </div>
+                            <h3 class="project-title">OCT Eye Disease Classification</h3>
+                            <p class="project-description">
+                                Automated classification system for retinal OCT scans powered by transfer learning on a customized MobileNetV2 architecture. Designed a Flask application where doctors upload scans, receive immediate diagnoses (e.g., CNV, DME, Drusen, Normal) with confidence scores, and store histories in a secured SQLite DB.
+                            </p>
+                            <div class="project-footer">
+                                <span class="project-date"><i class="fa-regular fa-calendar"></i> May 2026</span>
+                                <div class="project-actions">
+                                    <a href="https://github.com/shamanthshettykr" target="_blank" rel="noopener" class="project-action-link" title="Source Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Smart Health Data Manager -->
+                    <div class="project-card card" data-category="fullstack">
+                        <div class="project-img-wrapper">
+                            <img src="images/health_manager_thumbnail.png" alt="Smart Health Data Manager Dashboard" class="project-img">
+                            <div class="project-overlay">
+                                <span class="project-link-text">Full Stack</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="badge">Django</span>
+                                <span class="badge">SQLite</span>
+                                <span class="badge">HTML5/CSS3</span>
+                                <span class="badge">JavaScript</span>
+                            </div>
+                            <h3 class="project-title">Smart Health Data Manager</h3>
+                            <p class="project-description">
+                                A clean, responsive clinical administrative system designed on Django's MVT structure. Facilitates secure CRUD operations for medical profiles, schedules, doctors, appointments billing details, and prescription database models. Built with relational optimization and transactional security.
+                            </p>
+                            <div class="project-footer">
+                                <span class="project-date"><i class="fa-regular fa-calendar"></i> Feb 2025</span>
+                                <div class="project-actions">
+                                    <a href="https://github.com/shamanthshettykr" target="_blank" rel="noopener" class="project-action-link" title="Source Code"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline -->
+        <section class="experience-section section" id="experience">
+            <div class="container">
+                <h2 class="section-title text-center">Work Experience</h2>
+                <div class="section-subtitle text-center">My journey in industrial training and software engineering environments</div>
+                
+                <div class="experience-timeline-container">
+                    <div class="exp-card card">
+                        <div class="exp-header">
+                            <div class="exp-icon">
+                                <i class="fa-solid fa-briefcase"></i>
+                            </div>
+                            <div class="exp-title-container">
+                                <h3 class="exp-job-title">AI and ML Trainee</h3>
+                                <h4 class="exp-company">Palle Technologies Pvt Ltd</h4>
+                            </div>
+                            <div class="exp-meta">
+                                <span class="exp-duration"><i class="fa-regular fa-calendar"></i> Nov 2025 – Mar 2026</span>
+                                <span class="badge badge-accent">Internship / Training</span>
+                            </div>
+                        </div>
+                        <div class="exp-body">
+                            <ul class="exp-list">
+                                <li>
+                                    <i class="fa-solid fa-circle-check list-icon"></i>
+                                    <span>Engineered backend systems using Python and <strong>Django</strong> framework, developing web architectures based on the MVT design pattern.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check list-icon"></i>
+                                    <span>Acquired practical skills in relational database programming with <strong>MySQL</strong>, structuring schema designs, writing complex nested queries, optimization joins, and database operations.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check list-icon"></i>
+                                    <span>Developed, debugged, and documented applications, maintaining clean and robust backend source code structures.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check list-icon"></i>
+                                    <span>Collaborated on front-end layouts with core HTML, CSS, and basic JavaScript to support full-stack application connectivity.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section class="certifications-section section">
+            <div class="container">
+                <h2 class="section-title text-center">Certifications & Honors</h2>
+                <div class="section-subtitle text-center">Academic achievements, national-level hackathons, and verified NPTEL certifications</div>
+                
+                <div class="certifications-grid grid">
+                    <!-- Cert 1: NPTEL Discipline Star -->
+                    <div class="cert-card card has-preview">
+                        <div class="cert-img-wrapper">
+                            <img src="images/nptel_discipline_star.jpg" alt="NPTEL Discipline Star Certificate" class="cert-img">
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">NPTEL Discipline Star</h3>
+                            <p class="cert-issuer">IIT Madras / NPTEL — Jul-Dec 2025</p>
+                            <p class="cert-desc">Honored as an NPTEL Discipline Star by IIT Madras for completing multiple certified courses spanning 50+ weeks of learning in Computer Science with stellar scores.</p>
+                            <div class="cert-footer-actions">
+                                <span class="badge badge-accent">Honorable Star</span>
+                                <a href="images/nptel_discipline_star.jpg" target="_blank" rel="noopener" class="cert-action-btn" title="View Full Certificate"><i class="fa-solid fa-up-right-from-square"></i> View</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Cert 2: INFOTHON 4.0 -->
+                    <div class="cert-card card has-preview">
+                        <div class="cert-img-wrapper">
+                            <img src="images/infothon_certificate.png" alt="INFOTHON 4.0 Hackathon Certificate" class="cert-img">
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">INFOTHON 4.0 Hackathon</h3>
+                            <p class="cert-issuer">Vidyavardhaka College of Engineering, Mysuru — Feb 2025</p>
+                            <p class="cert-desc">Certificate of participation in INFOTHON 4.0, a highly competitive 24-hours National Level Hackathon organized by the Department of Information Science & Engineering.</p>
+                            <div class="cert-footer-actions">
+                                <span class="badge">National Hackathon</span>
+                                <a href="images/infothon_certificate.png" target="_blank" rel="noopener" class="cert-action-btn" title="View Full Certificate"><i class="fa-solid fa-up-right-from-square"></i> View</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3: Big Data Computing -->
+                    <div class="cert-card card has-preview">
+                        <div class="cert-img-wrapper">
+                            <img src="images/big_data_computing.png" alt="Big Data Computing Certificate" class="cert-img">
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">Big Data Computing</h3>
+                            <p class="cert-issuer">IIT Kharagpur / NPTEL — Aug-Oct 2025 (8 Weeks)</p>
+                            <div class="cert-stats">
+                                <span class="stat-tag">Assignments: <strong>25/25</strong></span>
+                                <span class="stat-tag">Exam: <strong>49.5/75</strong></span>
+                                <span class="stat-tag">Consolidated: <strong>75%</strong></span>
+                            </div>
+                            <div class="cert-footer-actions">
+                                <span class="badge badge-silver">Elite + Silver</span>
+                                <a href="images/Big Data Computing.pdf" target="_blank" rel="noopener" class="cert-action-btn pdf-btn" title="View PDF Certificate"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4: Python for Data Science -->
+                    <div class="cert-card card has-preview">
+                        <div class="cert-img-wrapper">
+                            <img src="images/python_for_data_science.png" alt="Python for Data Science Certificate" class="cert-img">
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">Python for Data Science</h3>
+                            <p class="cert-issuer">IIT Madras — Jul-Aug 2025 (4 Weeks)</p>
+                            <div class="cert-stats">
+                                <span class="stat-tag">Assignments: <strong>24.17/25</strong></span>
+                                <span class="stat-tag">Exam: <strong>48.98/75</strong></span>
+                                <span class="stat-tag">Consolidated: <strong>73%</strong></span>
+                            </div>
+                            <div class="cert-footer-actions">
+                                <span class="badge">Elite Certificate</span>
+                                <a href="images/Python for Data Science (1).pdf" target="_blank" rel="noopener" class="cert-action-btn pdf-btn" title="View PDF Certificate"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 5: Machine Learning -->
+                    <div class="cert-card card has-preview">
+                        <div class="cert-img-wrapper">
+                            <img src="images/machine_learning.png" alt="Machine Learning Certificate" class="cert-img">
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">Machine Learning</h3>
+                            <p class="cert-issuer">IIT Madras — Jan-Mar 2025 (8 Weeks)</p>
+                            <div class="cert-stats">
+                                <span class="stat-tag">Assignments: <strong>22.55/25</strong></span>
+                                <span class="stat-tag">Exam: <strong>37.5/75</strong></span>
+                                <span class="stat-tag">Consolidated: <strong>60%</strong></span>
+                            </div>
+                            <div class="cert-footer-actions">
+                                <span class="badge">Elite Certificate</span>
+                                <a href="images/Machine Learning, ML (1).pdf" target="_blank" rel="noopener" class="cert-action-btn pdf-btn" title="View PDF Certificate"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 6: Python DSA -->
+                    <div class="cert-card card has-preview">
+                        <div class="cert-img-wrapper">
+                            <img src="images/python_dsa.png" alt="Programming, Data Structures & Algorithms using Python Certificate" class="cert-img">
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">Programming, Data Structures & Algorithms using Python</h3>
+                            <p class="cert-issuer">IIT Madras — Jul-Sep 2024 (8 Weeks)</p>
+                            <div class="cert-stats">
+                                <span class="stat-tag">Assignments: <strong>21.88/25</strong></span>
+                                <span class="stat-tag">Exam: <strong>33.75/75</strong></span>
+                                <span class="stat-tag">Consolidated: <strong>56%</strong></span>
+                            </div>
+                            <div class="cert-footer-actions">
+                                <span class="badge">Verified Certificate</span>
+                                <a href="images/NPTEL CERTIFICATION.pdf" target="_blank" rel="noopener" class="cert-action-btn pdf-btn" title="View PDF Certificate"><i class="fa-solid fa-file-pdf"></i> PDF</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 7: Java -->
+                    <div class="cert-card card course-cert">
+                        <div class="cert-icon-wrapper elite-silver">
+                            <i class="fa-brands fa-java"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">Programming in Java</h3>
+                            <p class="cert-issuer">IIT Kharagpur — NPTEL</p>
+                            <div class="cert-desc-short">Elite + Silver NPTEL certified course in advanced Java structures, concurrency, OOP principles and exceptions.</div>
+                            <div class="cert-footer-actions">
+                                <span class="badge badge-silver">Elite + Silver</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section" id="contact">
+            <div class="container">
+                <h2 class="section-title text-center">Get In Touch</h2>
+                <div class="section-subtitle text-center">Have a question or want to work together? Let's connect!</div>
+                
+                <div class="contact-grid grid">
+                    <!-- Info details -->
+                    <div class="contact-info-panel card">
+                        <h3 class="contact-panel-title">Contact Information</h3>
+                        <p class="contact-panel-desc">Feel free to reach out to me via email or phone. I will get back to you as soon as possible.</p>
+                        
+                        <div class="contact-details-list">
+                            <div class="contact-detail-card">
+                                <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="contact-detail-text">
+                                    <h4>Email</h4>
+                                    <a href="mailto:shamanthshettykr52@gmail.com">shamanthshettykr52@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-card">
+                                <div class="contact-detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="contact-detail-text">
+                                    <h4>Phone</h4>
+                                    <a href="tel:+919740642860">+91 97406 42860</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-card">
+                                <div class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="contact-detail-text">
+                                    <h4>Location</h4>
+                                    <span>Chikkamagaluru, Karnataka, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social-bar">
+                            <a href="https://linkedin.com/in/shamanth-shetty-kr-065483339" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://github.com/shamanthshettykr" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://leetcode.com/u/shamanthshettykr" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-panel card">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group-row grid">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" id="name" name="name" class="form-input" placeholder="e.g. John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" id="email" name="email" class="form-input" placeholder="e.g. john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" id="subject" name="subject" class="form-input" placeholder="e.g. Backend Developer Intern Opportunity" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message" class="form-input form-textarea" placeholder="How can I help you?..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <i class="fa-solid fa-paper-plane btn-icon"></i>
+                            </button>
+                        </form>
+                        <div id="form-feedback" class="form-feedback hidden"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <span>&lt;</span>Shamanth Shetty K R<span class="logo-accent">/&gt;</span>
+            </div>
+            <p class="footer-copy">&copy; <span id="current-year"></span>. All rights reserved. Designed with precision &lt;3</p>
+            <div class="footer-scroll-top">
+                <a href="#home" class="scroll-top-btn" aria-label="Scroll back to top">
+                    <i class="fa-solid fa-chevron-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
